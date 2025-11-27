@@ -1,0 +1,23 @@
+{
+  "name": "outlook-draft-opener",
+  "version": "1.0.0",
+  "description": "מערכת לפתיחת טיוטות מייל ב-Outlook מתוך אפליקציית Web",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install && cd ../OutlookDesktopApp && dotnet restore",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd frontend && npm start",
+    "start-desktop": "cd OutlookDesktopApp && dotnet run",
+    "build-desktop": "cd OutlookDesktopApp && dotnet build --configuration Release"
+  },
+  "keywords": [
+    "outlook",
+    "email",
+    "draft",
+    "automation",
+    "recruitment",
+    "cv",
+    "resume"
+  ]
+}
